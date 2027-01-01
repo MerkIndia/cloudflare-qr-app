@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR code generator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/" {{#if onHome}}aria-current="page"{{/if}}>Make QR code</a>
+    <a href="/stats" {{#if onStats}}aria-current="page"{{/if}}>History and chart</a>
+  </nav>
+  <main>{{{body}}}</main>
+</body>
+</html>

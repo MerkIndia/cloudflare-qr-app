@@ -1,0 +1,20 @@
+<h1>Make a QR code</h1>
+
+<form action="/generate" method="post">
+  <label for="filename">Filename</label>
+  <input id="filename" name="filename" value="{{filename}}" placeholder="my-qrcode" required>
+
+  <label for="url">Drive link or URL</label>
+  <input id="url" name="url" type="url" value="{{url}}" placeholder="https://drive.google.com/drive/folders/..." required>
+
+  <label for="folder">Storage folder (optional)</label>
+  <input id="folder" name="folder" value="{{folder}}" placeholder="projects/2026">
+
+  <button type="submit">Generate QR code</button>
+</form>
+
+<div id="result" aria-live="polite">
+  {{> result}}
+</div>
+
+<script src="/script.js"></script>

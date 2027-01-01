@@ -1,0 +1,26 @@
+<h1>History and chart</h1>
+<p>Total: <strong>{{total}}</strong>. Today: <strong>{{today}}</strong>.</p>
+
+{{#if total}}
+	<canvas
+		id="chart"
+		data-days="{{chartData}}"
+		aria-label="QR codes generated per day"
+		role="img"
+	></canvas>
+
+	{{!-- <h2>Each QR code</h2>
+	<div class="scroll">
+		<table>
+			<tr><th>Filename</th><th>Link</th><th>Times</th><th>Last generated</th></tr>
+			{{#each codes}}
+				<tr><td>{{name}}</td><td><code>{{url}}</code></td><td>{{count}}</td><td>{{last}}</td></tr>
+			{{/each}}
+		</table>
+	</div> --}}
+
+	<script src="/vendor/chart.umd.js"></script>
+	<script src="/chart-page.js"></script>
+{{else}}
+	<p>No records yet. <a href="/">Generate your first QR code.</a></p>
+{{/if}}

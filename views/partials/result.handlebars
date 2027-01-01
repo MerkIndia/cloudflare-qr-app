@@ -1,0 +1,11 @@
+{{#if error}}
+	<p class="error" role="alert">{{error}}</p>
+{{/if}}
+
+{{#if image}}
+	<section>
+		<img src="{{image}}" alt="QR code for {{url}}" width="300" height="300" />
+		<a class="download" href="{{image}}" download="{{downloadName}}">Download QR code</a>
+		<p>Saved to <code>{{savedPath}}</code></p>
+	</section>
+{{/if}}
