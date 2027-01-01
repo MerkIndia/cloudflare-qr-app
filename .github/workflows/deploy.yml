@@ -22,7 +22,7 @@ jobs:
           node-version: 22
 
       - run: npm ci
+      - run: npx cf deploy
         env:
           TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      - run: npx cf deploy
 
